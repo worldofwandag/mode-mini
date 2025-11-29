@@ -13,7 +13,7 @@ html, body {
 }
 
 
-.app-container {
+.wrapper {
     min-height: 100vh;
     width: 100%;
     margin: 0;
@@ -54,13 +54,13 @@ main {
 }
 
 
-.app-container.dark-theme {
+.wrapper.dark-theme {
     background-color: #0C4A6E;
     color: #F0F9FF;
 }
 
 
-.app-container.light-theme {
+.wrapper.light-theme {
     background-color: #F0F9FF;
     color: #0C4A6E;
 }

@@ -7,15 +7,14 @@ import Button from "./components/Button";
 const ThemeContext = createContext();
 
 export default function Home() {
-  const [theme, setTheme] = useState("dark");
 
-  function toggleMode() {
-    setTheme((prev) => (prev === "dark" ? "light" : "dark"));
+  const [ theme, setTheme ] = useState('light')
+  function toggleTheme() {
+    setTheme(prev => prev === 'light' ?  'dark' : 'light')
   }
-
   return (
-    <ThemeContext.Provider value={{ toggleMode, theme }}>
-      <div className={`app-container ${theme}-theme`}>
+    <ThemeContext.Provider value={{toggleTheme, theme}}>
+      <div className={`wrapper ${theme}-theme`}>
         <Header />
         <Button />
       </div>

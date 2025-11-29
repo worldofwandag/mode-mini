@@ -1,16 +1,13 @@
 'use client'
-
-import React, { useContext} from 'react';
-import { ThemeContext } from '../page'
+import { ThemeContext } from "../page";
+import { useContext } from "react";
 
 const Button = () => {
-    const {toggleMode, theme} = useContext(ThemeContext)
+    const { toggleTheme, theme } = useContext(ThemeContext)
     return (
-        <div>
-            <button onClick={toggleMode} className={`{theme}-theme`}>
-                Switch Theme
-            </button>
-        </div>
+        <button onClick={toggleTheme} className={`${theme}-theme`}>
+            Switch Theme
+        </button>
     );
 }
 

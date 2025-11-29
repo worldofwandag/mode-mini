@@ -1,13 +1,14 @@
 'use client'
-
-import React, { useContext} from 'react';
-import { ThemeContext } from '../page'
+import { ThemeContext } from "../page";
+import { useContext } from "react";
 
 const Header = () => {
-    const {theme} = useContext(ThemeContext)
+    const { theme } = useContext(ThemeContext)
+    const themeText = theme[0].toUpperCase() + theme.slice(1)
+
     return (
-        <header className={`${theme}-theme`} >
-            <h1>{theme === 'dark' ? 'Light' : 'Dark'} </h1>
+        <header className={`${theme}-theme`}>
+            <h1>{themeText} Theme</h1>
         </header>
     );
 }
